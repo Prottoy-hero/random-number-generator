@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+}
+header h1 {
+  background-color: hsl(0deg, 0%, 20%);
+  font-size: 5rem;
+  color: white;
+  text-align: center;
+  padding: 2.5rem;
+}
+main {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+.number-guessing-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 50%;
+}
+.number-guessing-box label {
+  font-size: 3rem;
+  font-weight: 600;
+  color: hsl(0deg, 0%, 30%);
+}
+.number-guessing-box input {
+  border: none;
+  border-bottom: 2px solid hsl(0deg, 10%, 20%);
+  padding: 10px 20px;
+  font-size: 1.5rem;
+  color: hsl(0deg, 0%, 30%);
+  width: 100%;
+}
+.number-guessing-box input:focus {
+  outline: 0;
+}
+
+.number-guessing-display {
+  width: 50%;
+  height: 20%;
+  background-color: hsl(0deg, 0%, 85%);
+}

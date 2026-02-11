@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Random Number Generator</title>
+  </head>
+  <body>
+    <header>
+      <h1>Guess The Number</h1>
+    </header>
+    <main>
+      <div class="number-guessing-box">
+        <label for="number-guess">Guess a number-</label>
+        <input
+          type="number"
+          name="guessed-number"
+          id="number-guess"
+          placeholder="Guess a number between 1 to 100"
+          max="100"
+          min="0"
+        />
+      </div>
+      <div class="number-guessing-display"></div>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
